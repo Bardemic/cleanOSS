@@ -6,3 +6,6 @@ CleanOSS will keep track of users' activity across repositories. Maintainers can
 - users with 3+ pull requests that were flagged as AI across all repos are banned from contributing
 - users with 10+ closed pull requests and 0 approved pull requests in the repo are banned from contributing
 
+<!-- stripe-projects-cli managed:claude-md:start -->
+look at AGENTS.md for your rules
+<!-- stripe-projects-cli managed:claude-md:end -->

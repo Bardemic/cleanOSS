@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "providers": {
+    "posthog": {
+      "name": "PostHog"
+    },
+    "supabase": {
+      "name": "Supabase"
+    },
+    "vercel": {
+      "name": "Vercel"
+    }
+  },
+  "resources": {
+    "posthog-analytics": {
+      "name": "posthog-analytics",
+      "providerName": "PostHog",
+      "serviceId": "analytics"
+    },
+    "supabase-supabase:free": {
+      "name": "supabase-supabase:free",
+      "providerName": "Supabase",
+      "serviceId": "supabase:free"
+    },
+    "vercel-project": {
+      "name": "vercel-project",
+      "providerName": "Vercel",
+      "serviceId": "project"
+    }
+  }
+}

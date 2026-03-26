@@ -1,0 +1,28 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 1rem 1.25rem;
+  background: #111;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  transition: border-color 0.15s;
+  font-size: 0.9375rem;
+}
+
+.card:hover {
+  border-color: #444;
+}
+
+.owner {
+  color: var(--color-muted);
+}
+
+.name {
+  font-weight: 600;
+}
+
+.arrow {
+  margin-left: auto;
+  color: var(--color-muted);
+}
